@@ -1,0 +1,4 @@
+- 모든  tag는  border의 기본값은 0이다.
+- contents : border 내부에 적용된 데이터, 이미지
+- padding : border 와 contents 사이의 간격
+- margin : border  밖의 간격.
